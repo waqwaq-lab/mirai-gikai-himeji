@@ -27,6 +27,9 @@ export const UPDATES: [Update, ...Update[]] = [
         text: "暮らしの28の課題を、市の総合計画の9つの分野に分けて載せました。",
         href: routes.issueList(),
       },
+      {
+        text: "市の予算の流れを見る「姫路市予算ビュー」へのリンクを、メニューに足しました。",
+      },
     ],
   },
 ];

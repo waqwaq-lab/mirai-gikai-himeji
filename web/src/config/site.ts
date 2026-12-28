@@ -16,8 +16,10 @@ export const SITE = {
     | null,
   upstreamSite: "https://gikai.team-mir.ai/",
   upstreamRepo: "https://github.com/team-mirai/mirai-gikai",
-  /** 姫路市予算ビュー。公開するまでは null(メニューに出さない) */
-  budgetView: (process.env.NEXT_PUBLIC_BUDGET_VIEW ?? null) as string | null,
+  /** 姫路市予算ビュー(別のサイト)。null にするとメニューとフッターに出ない */
+  budgetView: "https://waqwaq-lab.github.io/himeji-yosan-view/" as
+    | string
+    | null,
 } as const;
 
 const CITY = "https://www.city.himeji.lg.jp";

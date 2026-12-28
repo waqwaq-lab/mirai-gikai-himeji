@@ -41,4 +41,4 @@ node tools/check-site.mjs         # 内部リンクの点検
 
 ## 公開するとき
 
-`web/src/config/site.ts` の `sourceRepo`(ソースコードの公開先、AGPL-3.0 第13条)と `url` を必ず入れます。姫路市予算ビューも公開したら `budgetView` を入れると、メニューに出ます。
+`web/src/config/site.ts` の `sourceRepo`(ソースコードの公開先、AGPL-3.0 第13条)と `url` を必ず入れます。`budgetView` は姫路市予算ビュー(別のサイト)の住所で、メニューとフッターに出ます。
