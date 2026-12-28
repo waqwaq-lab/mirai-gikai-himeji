@@ -4,13 +4,8 @@ import Link from "next/link";
 import { SITE } from "@/config/site";
 import { asset, routes } from "@/lib/routes";
 
-/** short は、幅が狭くて1段に入らないときの短い名前 */
-const NAV: { label: string; short?: string; href: string }[] = [
-  {
-    label: "市民実感の「市の総合計画」達成率",
-    short: "市民実感の達成率",
-    href: routes.jikkan(),
-  },
+const NAV = [
+  { label: "市民実感の達成率", href: routes.jikkan() },
   { label: "アンケート", href: routes.issues() },
   { label: "議案", href: routes.billsList() },
 ];
@@ -47,14 +42,7 @@ export function Header() {
         >
           {NAV.map((item) => (
             <Link key={item.href} href={item.href} className={ITEM_CLASS}>
-              {item.short ? (
-                <>
-                  <span className="pc:hidden">{item.short}</span>
-                  <span className="hidden pc:inline">{item.label}</span>
-                </>
-              ) : (
-                item.label
-              )}
+              {item.label}
             </Link>
           ))}
           {SITE.budgetView && (

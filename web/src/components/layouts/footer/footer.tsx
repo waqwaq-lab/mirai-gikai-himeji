@@ -4,7 +4,7 @@ import { routes } from "@/lib/routes";
 
 const LINKS = [
   { label: "トップ", href: routes.home() },
-  { label: "市民実感の「市の総合計画」達成率", href: routes.jikkan() },
+  { label: "市民実感の達成率", href: routes.jikkan() },
   { label: "アンケート", href: routes.issues() },
   { label: "議案", href: routes.billsList() },
   { label: "このサイトについて", href: routes.about() },
