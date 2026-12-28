@@ -137,7 +137,7 @@ function IssueArticle({ issue }: { issue: Issue }) {
               {survey.rank}番目です。
             </>
           ) : (
-            "2026年2月の調査でも、直接は聞いていません。暮らしへの影響が大きいため、AI・サイト作成者が加えました。"
+            "2026年2月の調査でも、直接は聞いていません。暮らしへの影響が大きいため、サイト作成者が加えました。"
           )}
         </p>
         {survey?.grades?.[1] && (
@@ -246,8 +246,7 @@ function SolutionItem({ solution }: { solution: Solution }) {
 const STATUS_CLASS: Record<Request["status"], string> = {
   市が要望済み: "bg-mirai-brand-mint text-mirai-brand-teal-deep",
   市議会が可決: "bg-primary-accent text-white",
-  "まだ(AI・サイト作成者の案)":
-    "bg-stance-neutral-badge-bg text-stance-neutral",
+  "まだ(サイト作成者の案)": "bg-stance-neutral-badge-bg text-stance-neutral",
 };
 
 function RequestItem({ request }: { request: Request }) {
@@ -281,7 +280,7 @@ function Block({
   children,
 }: {
   title: string;
-  /** 事実ではなく、AI・サイト作成者の見立てや案であることを示す */
+  /** 事実ではなく、サイト作成者の見立てや案であることを示す */
   isProposal?: boolean;
   children: ReactNode;
 }) {
@@ -291,7 +290,7 @@ function Block({
         {title}
         {isProposal && (
           <span className="rounded-md bg-stance-neutral-badge-bg px-2 py-0.5 text-xs font-bold text-stance-neutral">
-            AI・サイト作成者の案
+            サイト作成者の案
           </span>
         )}
       </h2>

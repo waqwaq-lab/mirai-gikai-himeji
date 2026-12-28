@@ -14,7 +14,7 @@ export type Solution = {
 export type RequestStatus =
   | "市が要望済み"
   | "市議会が可決"
-  | "まだ(AI・サイト作成者の案)";
+  | "まだ(サイト作成者の案)";
 
 export type Request = {
   /** 頼む相手 */

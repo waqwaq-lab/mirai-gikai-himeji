@@ -102,7 +102,7 @@ const issues = readFileSync(new URL("../data/issues.txt", import.meta.url), "utf
     requests: pick("R").map((l) => { const [to, ask, why, status, billId] = l.split("|"); return { to, ask, why, status, ...(billId ? { billId } : {}) }; }),
     watch: pick("W")[0], billIds: pick("B")[0].split(",").filter(Boolean), sourceKeys: pick("U")[0].split(","),
   };
-  if (!summary || !issue.cause || !issue.watch || issue.facts.length < 3 || issue.solutions.some((s) => !s.tradeoff) || issue.requests.some((r) => !["市が要望済み", "市議会が可決", "まだ(AI・サイト作成者の案)"].includes(r.status))) throw new Error(`課題の項目が足りない: ${id}`);
+  if (!summary || !issue.cause || !issue.watch || issue.facts.length < 3 || issue.solutions.some((s) => !s.tradeoff) || issue.requests.some((r) => !["市が要望済み", "市議会が可決", "まだ(サイト作成者の案)"].includes(r.status))) throw new Error(`課題の項目が足りない: ${id}`);
   for (const b of [...issue.billIds, ...issue.requests.flatMap((r) => r.billId ?? [])]) if (!known.has(b)) throw new Error(`課題の議案が無い: ${id} ${b}`);
   for (const k of issue.sourceKeys) if (!SOURCE_KEYS.includes(k)) throw new Error(`知らない出典: ${id} ${k}`);
   return issue;

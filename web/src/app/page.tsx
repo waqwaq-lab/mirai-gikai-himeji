@@ -68,7 +68,7 @@ export default function Home() {
             <ChevronRight className="size-4 shrink-0" aria-hidden />
           </Link>
           <p className="mt-1 text-sm leading-relaxed text-mirai-text-secondary">
-            市の総合計画の9つの分野に分けて並べました。並びは順位ではありません。解決策は、AI・サイト作成者が公式資料をもとに考えた案です。市や市議会の見解ではありません。
+            市の総合計画の9つの分野に分けて並べました。並びは順位ではありません。解決策は、サイト作成者が公式資料をもとに考えた案です。市や市議会の見解ではありません。
           </p>
         </div>
         {issueFields.map(({ field, items }) => (

@@ -37,11 +37,12 @@ export default function AboutPage() {
       <Section title="目的">
         <p>{SITE.description}</p>
         <p>
-          <strong>
-            これは政党チームみらいが運営しているものではありません。
-          </strong>
-          姫路市・姫路市議会の公式サイトでもありません。
+          「{SITE.name}
+          」は、個人が非公式に運営するサイトです。姫路市議会公式サイトの資料をもとに作成しています。姫路市・姫路市議会の公式サイトではありません。
         </p>
+        {/* 本家の FORK_GUIDELINES.md の必須要件5。消さない */}
+        <p>これは政党チームみらいが運営しているものではありません。</p>
+        <p>サイト作成者提案はAIをベースに考えたものです。</p>
       </Section>
       <Section title="載せているもの">
         <p>
