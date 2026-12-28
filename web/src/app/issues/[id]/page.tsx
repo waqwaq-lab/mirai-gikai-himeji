@@ -135,17 +135,21 @@ function IssueArticle({ issue }: { issue: Issue }) {
               </Link>
               で、低いほうから
               {survey.rank}番目です。
-              {survey.grades && (
-                <span className="block">
-                  市の自己評価(S〜Dの5段階):アンケート {survey.grades[0]}
-                  {survey.grades[1] && `、成果指標 ${survey.grades[1]}`}
-                </span>
-              )}
             </>
           ) : (
             "2026年2月の調査でも、直接は聞いていません。暮らしへの影響が大きいため、AI・サイト作成者が加えました。"
           )}
         </p>
+        {survey?.grades?.[1] && (
+          <p className="mt-4 rounded-lg border border-mirai-border bg-mirai-surface px-4 py-3 text-sm">
+            <span className="font-bold">
+              市の自己評価:<span className="text-lg">{survey.grades[1]}</span>
+            </span>
+            <span className="block">
+              目標にどれだけ届いたかの評価。高い順に S・A・B・C・D
+            </span>
+          </p>
+        )}
       </div>
       <Block title="事実">
         <Points items={issue.facts} />
