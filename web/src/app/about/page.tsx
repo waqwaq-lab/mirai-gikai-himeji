@@ -99,7 +99,7 @@ export default function AboutPage() {
         <p>
           <ExternalLink href={SITE.upstreamSite}>みらい議会</ExternalLink>の
           <ExternalLink href={SITE.upstreamRepo}>公開コード</ExternalLink>
-          を、札幌市議会用に改変した「みらい議会＠札幌市」を、2026年12月28日に姫路市議会用に改変したものです。ライセンスは
+          を、札幌市議会用に改変した「わかる議会＠札幌市」を、2026年12月28日に姫路市議会用に改変したものです。ライセンスは
           AGPL-3.0 です。
         </p>
         <p>

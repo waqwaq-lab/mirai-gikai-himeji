@@ -1,9 +1,9 @@
-# みらい議会＠姫路市
+# わかる議会＠姫路市
 
 姫路市議会で何が決まったかを、議案ごとにわかりやすく伝える、市民向けの非公式サイトです。
 
 - これは政党チームみらいが運営しているものではありません。姫路市・姫路市議会の公式サイトでもありません。
-- [みらい議会](https://gikai.team-mir.ai/)([ソースコード](https://github.com/team-mirai/mirai-gikai)、版 a2a6e41)を札幌市議会用に改変した[みらい議会＠札幌市](https://github.com/waqwaq-lab/mirai-gikai-sapporo)を、2026年12月28日に姫路市議会用に改変したものです。ライセンスは [AGPL-3.0](./LICENSE) です。
+- [みらい議会](https://gikai.team-mir.ai/)([ソースコード](https://github.com/team-mirai/mirai-gikai)、版 a2a6e41)を札幌市議会用に改変した[わかる議会＠札幌市](https://github.com/waqwaq-lab/mirai-gikai-sapporo)を、2026年12月28日に姫路市議会用に改変したものです。ライセンスは [AGPL-3.0](./LICENSE) です。
 
 ## 札幌市版との違い
 
