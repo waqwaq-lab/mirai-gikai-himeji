@@ -8,6 +8,7 @@ import { sessions } from "@/data";
 import { BillDisclaimer } from "@/features/bills/server/components/bill-disclaimer";
 import { issueFields } from "@/features/issues/fields";
 import { type Issue, issues } from "@/features/issues/issues";
+import { PolicyNameTable } from "@/features/issues/policy-names";
 import { CommentBadge } from "@/features/issues/public-comment";
 import { CurrentSession } from "@/features/sessions/client/components/current-session";
 import { routes } from "@/lib/routes";
@@ -70,6 +71,9 @@ export default function Home() {
           <p className="mt-1 text-sm leading-relaxed text-mirai-text-secondary">
             市の総合計画の9つの分野に分けて並べました。並びは順位ではありません。解決策は、サイト作成者が公式資料をもとに考えた案です。市や市議会の見解ではありません。
           </p>
+          <div className="mt-3">
+            <PolicyNameTable />
+          </div>
         </div>
         {issueFields.map(({ field, items }) => (
           <div key={field} className="mt-7">
