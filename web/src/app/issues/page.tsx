@@ -5,6 +5,7 @@ import { Breadcrumb } from "@/components/ui/breadcrumb";
 import { SITE } from "@/config/site";
 import { CitizenWishes } from "@/features/issues/citizen-wishes";
 import { EVALUATION, issues } from "@/features/issues/issues";
+import { PolicyNameTable } from "@/features/issues/policy-names";
 import { routes } from "@/lib/routes";
 import { formatDate } from "@/lib/utils/date";
 
@@ -86,6 +87,8 @@ export default function IssuesPage() {
           <ExternalLink href={EVALUATION.url}>{EVALUATION.label}</ExternalLink>
         </p>
       </section>
+
+      <PolicyNameTable />
     </Container>
   );
 }

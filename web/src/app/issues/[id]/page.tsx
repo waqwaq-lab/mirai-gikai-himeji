@@ -14,6 +14,7 @@ import {
   type Request,
   type Solution,
 } from "@/features/issues/issues";
+import { PolicyNameText } from "@/features/issues/policy-names";
 import { focusOf, IMPORTANCE } from "@/features/issues/priorities";
 import { ProposalNote } from "@/features/issues/proposal-note";
 import { CommentNotice } from "@/features/issues/public-comment";
@@ -140,16 +141,23 @@ function IssueArticle({ issue }: { issue: Issue }) {
             "2026年2月の調査でも、直接は聞いていません。暮らしへの影響が大きいため、サイト作成者が加えました。"
           )}
         </p>
-        {survey?.grades?.[1] && (
-          <p className="mt-4 rounded-lg border border-mirai-border bg-mirai-surface px-4 py-3 text-sm">
-            <span className="font-bold">
-              市の自己評価:<span className="text-lg">{survey.grades[1]}</span>
-            </span>
-            <span className="block">
-              目標にどれだけ届いたかの評価。高い順に S・A・B・C・D
-            </span>
+        <div className="mt-4 rounded-lg border border-mirai-border bg-mirai-surface px-4 py-3 text-sm">
+          <p>
+            <span className="font-bold">市の政策名:</span>
+            <PolicyNameText issueId={issue.id} />
           </p>
-        )}
+          {survey?.grades?.[1] && (
+            <p className="mt-2">
+              <span className="font-bold">
+                市の自己評価:
+                <span className="text-lg">{survey.grades[1]}</span>
+              </span>
+              <span className="block">
+                目標にどれだけ届いたかの評価。高い順に S・A・B・C・D
+              </span>
+            </p>
+          )}
+        </div>
       </div>
       <Block title="事実">
         <Points items={issue.facts} />
